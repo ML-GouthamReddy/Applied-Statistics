@@ -70,7 +70,7 @@ Here’s what I have learned in R so far:
 
 🖥 **R-scripts** &nbsp;&nbsp; | &nbsp;&nbsp; 📊 **Projects** &nbsp;&nbsp; | &nbsp;&nbsp; 🗃 **Datasets**  
 :---: | :---: | :---:  
-`Scripts & analysis` | `Mini-projects` | `Sample datasets`  
+`R Scripts & analysis` | `Mini-projects` | `Datasets used`  
 
 </div>
 
