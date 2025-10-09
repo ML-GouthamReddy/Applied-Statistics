@@ -62,17 +62,18 @@ Here’s what I have learned in R so far:
 │
 ├── 🖥 R-scripts/
 ├── 📊 Projects/
-├── 🗃 Datasets/
-└── 📈 Reports/
+└── 🗃 Datasets/
 ```
+
 
 <div align="center">
 
-🖥 **R-scripts** &nbsp;&nbsp; | &nbsp;&nbsp; 📊 **Projects** &nbsp;&nbsp; | &nbsp;&nbsp; 🗃 **Datasets** &nbsp;&nbsp; | &nbsp;&nbsp; 📈 **Reports**  
-:---: | :---: | :---: | :---:  
-`Scripts & analysis` | `Mini-projects` | `Sample datasets` | `Visualizations & summaries`  
+🖥 **R-scripts** &nbsp;&nbsp; | &nbsp;&nbsp; 📊 **Projects** &nbsp;&nbsp; | &nbsp;&nbsp; 🗃 **Datasets**  
+:---: | :---: | :---:  
+`Scripts & analysis` | `Mini-projects` | `Sample datasets`  
 
 </div>
+
 
 > Each folder contains scripts, projects, datasets, and reports for **reproducibility and exploration**.
 
