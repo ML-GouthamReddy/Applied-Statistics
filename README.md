@@ -57,23 +57,12 @@ Here’s what I have learned in R so far:
 ---
 
 ## 🗂 Repository Structure
-```  
-📁 Applied-Statistics-Portfolio/
-│
-├── 🖥 R-scripts/
-├── 📊 Projects/
-└── 🗃 Datasets/
-```
 
-
-<div align="center">
-
-🖥 **R-scripts** &nbsp;&nbsp; | &nbsp;&nbsp; 📊 **Projects** &nbsp;&nbsp; | &nbsp;&nbsp; 🗃 **Datasets**  
-:---: | :---: | :---:  
-`R Scripts & analysis` | `Mini-projects` | `Datasets used`  
+All my work lives in one place for now: **R scripts, mini-projects, datasets, and reports** are all kept directly in the main folder.  
+No subfolders yet—everything’s easy to access and explore.
+ 
 
 </div>
-
 
 > Each folder contains scripts, projects, datasets, and reports for **reproducibility and exploration**.
 
